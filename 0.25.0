@@ -1,0 +1,36 @@
+Requirement already satisfied: huggingface_hub in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (0.20.3)
+Collecting huggingface_hub
+  Downloading huggingface_hub-1.2.3-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: filelock in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (3.20.1)
+Requirement already satisfied: fsspec>=2023.5.0 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (2025.12.0)
+Collecting hf-xet<2.0.0,>=1.2.0 (from huggingface_hub)
+  Downloading hf_xet-1.2.0-cp37-abi3-win_amd64.whl.metadata (5.0 kB)
+Requirement already satisfied: httpx<1,>=0.23.0 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (0.28.1)
+Requirement already satisfied: packaging>=20.9 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (24.2)
+Requirement already satisfied: pyyaml>=5.1 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (6.0.3)
+Collecting shellingham (from huggingface_hub)
+  Using cached shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: tqdm>=4.42.1 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (4.67.1)
+Collecting typer-slim (from huggingface_hub)
+  Downloading typer_slim-0.20.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from huggingface_hub) (4.15.0)
+Requirement already satisfied: anyio in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from httpx<1,>=0.23.0->huggingface_hub) (4.12.0)
+Requirement already satisfied: certifi in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from httpx<1,>=0.23.0->huggingface_hub) (2025.11.12)
+Requirement already satisfied: httpcore==1.* in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from httpx<1,>=0.23.0->huggingface_hub) (1.0.9)
+Requirement already satisfied: idna in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from httpx<1,>=0.23.0->huggingface_hub) (3.11)
+Requirement already satisfied: h11>=0.16 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from httpcore==1.*->httpx<1,>=0.23.0->huggingface_hub) (0.16.0)
+Requirement already satisfied: colorama in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from tqdm>=4.42.1->huggingface_hub) (0.4.6)
+Requirement already satisfied: exceptiongroup>=1.0.2 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from anyio->httpx<1,>=0.23.0->huggingface_hub) (1.3.1)
+Requirement already satisfied: click>=8.0.0 in c:\users\mohit\anaconda3\envs\ayurmarg\lib\site-packages (from typer-slim->huggingface_hub) (8.3.1)
+Downloading huggingface_hub-1.2.3-py3-none-any.whl (520 kB)
+Downloading hf_xet-1.2.0-cp37-abi3-win_amd64.whl (2.9 MB)
+   ---------------------------------------- 2.9/2.9 MB 21.1 MB/s  0:00:00
+Using cached shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading typer_slim-0.20.0-py3-none-any.whl (47 kB)
+Installing collected packages: shellingham, hf-xet, typer-slim, huggingface_hub
+  Attempting uninstall: huggingface_hub
+    Found existing installation: huggingface-hub 0.20.3
+    Uninstalling huggingface-hub-0.20.3:
+      Successfully uninstalled huggingface-hub-0.20.3
+
+Successfully installed hf-xet-1.2.0 huggingface_hub-1.2.3 shellingham-1.5.4 typer-slim-0.20.0

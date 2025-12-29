@@ -1,0 +1,8 @@
+HF_TOKEN=
+
+GEMINI_API_KEY=
+
+PDF_PATH=data/xyz.pdf
+VECTORSTORE_DIR=vectorstore/faiss_index
+CHUNK_SIZE=1000
+CHUNK_OVERLAP=200

@@ -1,0 +1,23 @@
+# Core LangChain (LOCKED)
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.43
+langchain-text-splitters==0.2.4
+langsmith==0.1.147
+
+# Vector DB
+faiss-cpu==1.8.0
+
+# Embeddings / ML
+torch
+sentence-transformers==3.0.1
+
+# PDF loading
+pypdf==4.3.1
+cryptography>=3.1
+
+# Environment variables
+python-dotenv==1.0.1
+
+# UI
+streamlit==1.32.0
